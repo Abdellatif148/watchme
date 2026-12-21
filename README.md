@@ -1,6 +1,7 @@
 # watchme
 
-A new Flutter project.
+A new Flutter project. the apk is in realese
+
 
 ## Getting Started
 
